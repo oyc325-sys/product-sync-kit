@@ -1,0 +1,4 @@
+sku,name,cost,description,image_urls,options,stock,supplier
+TS-001,Basic Cotton T-Shirt,8500,<p>Soft 100% cotton tee.</p>,https://example.com/img/ts-001-1.jpg|https://example.com/img/ts-001-2.jpg,Color=Black/White/Navy;Size=S/M/L,120,Sample Supplier
+MUG-010,Ceramic Mug 350ml,4200,<p>Dishwasher safe.</p>,https://example.com/img/mug-010.jpg,,300,Sample Supplier
+BAG-205,Canvas Tote Bag,"12,000",<p>Everyday tote with inner pocket.</p>,,Color=Ivory/Black,45,Sample Supplier
