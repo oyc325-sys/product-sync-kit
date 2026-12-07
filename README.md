@@ -22,7 +22,7 @@ supplier CSV  →  standard Product  →  pricing rules  →  storefront (Cafe24
 ## Install
 
 ```bash
-git clone https://github.com/<your-username>/product-sync-kit.git
+git clone https://github.com/oyc325-sys/product-sync-kit.git
 cd product-sync-kit
 pip install -e ".[dev]"
 ```
